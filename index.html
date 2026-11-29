@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nandighosh Automation — Industrial Systems, Better Engineered.</title>
+    <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+
+<body>
+
+    <!-- SECTION 1A: CLEAN WHITE STICKY NAVIGATION -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="Nandighosh Automation Home">
+                <!-- <svg class="brand-logo-mark" width="38" height="38" viewBox="0 0 100 100" fill="none" xmlns="http://w3.org" aria-hidden="true">
+          <defs>
+            <linearGradient id="nandighoshGrad" x1="10" y1="85" x2="90" y2="15" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="50%" stop-color="#0ea5e9" />
+              <stop offset="100%" stop-color="#1d4ed8" />
+            </linearGradient>
+          </defs>
+          <path d="M18 86V14L68 62V14H82V86L32 38V86H18Z" fill="url(#nandighoshGrad)" />
+          <path d="M35 28L51 16L64 33" stroke="url(#nandighoshGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="51" cy="16" r="6.5" fill="#ffffff" stroke="url(#nandighoshGrad)" stroke-width="4" />
+          <circle cx="64" cy="35" r="5" fill="#ffffff" stroke="url(#nandighoshGrad)" stroke-width="3.5" />
+          <path d="M60 40L56 47L60 52M68 40L72 47L68 52" stroke="url(#nandighoshGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg> -->
+
+                <svg class="brand-logo-mark" width="42" height="42" viewBox="0 0 100 100" fill="none"
+                    xmlns="http://w3.org" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="nandighoshGrad" x1="14" y1="88" x2="88" y2="14"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#38efcf" />
+                            <stop offset="48%" stop-color="#0ea5e9" />
+                            <stop offset="100%" stop-color="#1d4ed8" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Sharp-peaked N matching your brand mark -->
+                    <path d="M16 88V12L72 67V23L86 12V88L30 33V88H16Z" fill="url(#nandighoshGrad)" />
+
+                    <!-- Upper Arm Segment (rising from N diagonal to elbow) -->
+                    <path d="M35 31L53 18" stroke="url(#nandighoshGrad)" stroke-width="7.5" stroke-linecap="round" />
+
+                    <!-- Forearm Segment (angled down-right from elbow to wrist) -->
+                    <path d="M53 18L66 40" stroke="url(#nandighoshGrad)" stroke-width="7.5" stroke-linecap="round" />
+
+                    <!-- Elbow Joint Ring -->
+                    <circle cx="53" cy="18" r="7.5" fill="#ffffff" stroke="url(#nandighoshGrad)" stroke-width="4.5" />
+
+                    <!-- Wrist Joint Ring -->
+                    <circle cx="66" cy="40" r="6" fill="#ffffff" stroke="url(#nandighoshGrad)" stroke-width="4" />
+
+                    <!-- Left Mechanical Gripper Claw -->
+                    <path d="M62 45L58 53L63 60" stroke="url(#nandighoshGrad)" stroke-width="4.2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+
+                    <!-- Right Mechanical Gripper Claw -->
+                    <path d="M70 45L74 53L69 60" stroke="url(#nandighoshGrad)" stroke-width="4.2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+
+
+                <div class="brand-wordmark">
+                    <span class="brand-title">NANDIGHOSH</span>
+                    <span class="brand-sub">
+                        <span class="brand-line"></span>
+                        AUTOMATION
+                        <span class="brand-line"></span>
+                    </span>
+                </div>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#capabilities">Capabilities</a>
+                <a href="#industries">Industries we serve</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Get in touch ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1B: FULL-VIEWPORT HERO & CLEAN SUNBURST DIAGRAM -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+
+                <!-- Left Column: Value Proposition -->
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        Industrial Automation &amp; Electrical Engineering
+                    </div>
+
+                    <h1 class="hero-title">Complex systems.<br /><span class="hero-title-muted">Engineered
+                            clearly.</span></h1>
+
+                    <p class="hero-subtitle">
+                        Automation, control software, electrical panels, site installation and commissioning — brought
+                        together by one engineering team from design to implementation.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Get in touch <span>↗</span></a>
+                        <a href="#capabilities" class="btn btn-secondary">See capabilities</a>
+                    </div>
+
+                    <div class="hero-pillars">
+                        <div class="pillar-item">
+                            <span class="pillar-label">01 / Engineering</span>
+                            <span class="pillar-value">Control · Electrical · Software</span>
+                        </div>
+                        <div class="pillar-item">
+                            <span class="pillar-label">02 / Execution</span>
+                            <span class="pillar-value">Build · Install · Commission</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Clean Sunburst Diagram Only -->
+                <div class="hero-visual">
+                    <div class="sunburst-wrapper">
+                        <canvas id="sunburstCanvas"></canvas>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 2: CAPABILITIES -->
+        <section id="capabilities" class="section-block">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-eyebrow">01 . CAPABILITIES</span>
+                    <h2 class="section-title">Everything connected. Nothing fragmented.</h2>
+                    <p class="section-desc">
+                        A six-discipline engineering model designed as one cohesive system — from CAD schematics and
+                        panel fabrication to PLC code, site execution, and plant-floor IT.
+                    </p>
+                </div>
+
+                <div class="capabilities-grid">
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">01</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Hardware Engineering</h3>
+                        <p class="cap-text">
+                            Detailed electrical schematics, 3D cabinet layouts, BOM generation, and panel architecture
+                            engineered for clean assembly and long-term serviceability.
+                        </p>
+                        <div class="cap-tags">
+                            <span>Solid Edge</span>
+                            <span>Auto-CAD</span>
+                        </div>
+                    </article>
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">02</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Panel / Cabinet Manufacturing</h3>
+                        <p class="cap-text">
+                            Purpose-built automation and electrical control panels fabricated, wired, and factory-tested
+                            for reliable industrial operation.
+                        </p>
+                        <div class="cap-tags">
+                            <span>PLC &amp; Control Desk</span>
+                            <span>VFD &amp; Soft-starter</span>
+                            <span>MCC &amp; PCC</span>
+                            <span>Pneumatic</span>
+                            <span>EX-Proof</span>
+                        </div>
+                    </article>
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">03</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Site Installation</h3>
+                        <p class="cap-text">
+                            Disciplined field execution that connects the engineered control system directly to your
+                            plant floor and process instrumentation.
+                        </p>
+                        <div class="cap-tags">
+                            <span>Supervision</span>
+                            <span>Installation</span>
+                            <span>Cables &amp; Cable Trays</span>
+                            <span>Sensors</span>
+                            <span>Field Devices</span>
+                        </div>
+                    </article>
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">04</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Software Engineering</h3>
+                        <p class="cap-text">
+                            Control logic, motion systems, HMI screens, and supervisory SCADA architectures built
+                            cleanly around your process and hardware.
+                        </p>
+                        <!-- Inside Card 04: Software Engineering -->
+                        <div class="cap-tags">
+                            <span>PCS7</span>
+                            <span>PLC S7 400F/H</span>
+                            <span>VFD / Servo / SIMOTION</span>
+                            <span>HMI</span>
+                            <span>SCADA (PCS7 / WinCC / Wonderware)</span>
+                        </div>
+                    </article>
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">05</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Commissioning</h3>
+                        <p class="cap-text">
+                            Structured cold/hot loop testing, drive tuning, safety validation, and production start-up
+                            across PLC, DCS, and drive platforms.
+                        </p>
+                        <div class="cap-tags">
+                            <span>PCS7</span>
+                            <span>PLC</span>
+                            <span>DCS</span>
+                            <span>DC Drives</span>
+                            <span>VFD / Servo</span>
+                        </div>
+                    </article>
+
+                    <article class="cap-card">
+                        <div class="cap-top">
+                            <span class="cap-num">06</span>
+                            <span class="cap-arrow">↗</span>
+                        </div>
+                        <h3 class="cap-title">Automation IT</h3>
+                        <p class="cap-text">
+                            Plant-floor data collection, automated reporting, and operational visibility bridging
+                            shop-floor machines with enterprise decisions.
+                        </p>
+                        <div class="cap-tags">
+                            <span>Automated MIS &amp; Batch Reporting</span>
+                            <span>SCADA Data Logging &amp; Reporting</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 3: INDUSTRIES WE SERVE -->
+        <!-- SECTION 3: INDUSTRIES WE SERVE (VISUAL RIBBON CARDS) -->
+        <section id="industries" class="section-block section-tinted">
+            <div class="container">
+
+                <div class="section-split-header">
+                    <div>
+                        <span class="section-eyebrow">02. INDUSTRIES WE SERVE</span>
+                        <h2 class="section-title">Experience across diverse industrial sectors.</h2>
+                    </div>
+                    <p class="section-desc">
+                        Every sector has its own process rhythm and regulatory demands. Our automation and electrical
+                        systems are engineered for environments where uptime, safety, and control precision matter most.
+                    </p>
+                </div>
+
+                <div class="sector-photo-grid">
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/manufacturing.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">01</span>
+                            <h3 class="sector-name">Manufacturing</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/processplants.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">02</span>
+                            <h3 class="sector-name">Process Plants</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/machinebuilders.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">03</span>
+                            <h3 class="sector-name">Machine Builders</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/materialhandling.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">04</span>
+                            <h3 class="sector-name">Material Handling</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/foodnbeverages.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">05</span>
+                            <h3 class="sector-name">Food &amp; Beverage</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/pharmacy.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">06</span>
+                            <h3 class="sector-name">Pharma</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/cement.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">07</span>
+                            <h3 class="sector-name">Cement</h3>
+                        </div>
+                    </article>
+
+                    <article class="sector-photo-card" style="--bg-img: url('../images/waternutilities.avif');">
+                        <div class="sector-ribbon">
+                            <span class="sector-num">08</span>
+                            <h3 class="sector-name">Water &amp; Utilities</h3>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- SECTION 4: GET IN TOUCH -->
+        <section id="contact" class="section-block">
+            <div class="container">
+
+                <div class="contact-layout">
+
+                    <!-- Left Column: Direct Engineering Inquiry Prompt -->
+                    <div class="contact-intro">
+                        <span class="section-eyebrow">03. GET IN TOUCH</span>
+                        <h2 class="section-title">Discuss your project with our engineering team.</h2>
+                        <p class="section-desc">
+                            Whether you are planning a greenfield automation line, control panel fabrication, or plant
+                            upgrade, reach out directly by phone or email.
+                        </p>
+                        <p class="inquiry-prompt">
+                            <strong>Quick Tip:</strong> Share your P&amp;ID, Single-Line Diagram (SLD), or URS for a
+                            faster technical consultation and budgetary estimate.
+                        </p>
+                    </div>
+
+                    <div class="contact-channels">
+                        <!-- Direct Phone Card -->
+                        <a href="tel:+919890016362" class="contact-card">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Direct Phone</span>
+                                <span class="contact-value">+91 98900 16362</span>
+                            </div>
+                            <span class="contact-action">Call ↗</span>
+                        </a>
+
+                        <!-- Email Card -->
+                        <a href="mailto:automationmrp@gmail.com" class="contact-card">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email Inquiries</span>
+                                <span class="contact-value">automationmrp@gmail.com</span>
+                            </div>
+                            <span class="contact-action">Email ↗</span>
+                        </a>
+
+                        <!-- Location & Service Coverage Card -->
+                        <div class="contact-card contact-card-static">
+                            <div class="contact-icon">
+                                <i data-lucide="globe"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Operations &amp; Site Execution</span>
+                                <span class="contact-value">India and Overseas (Pan-India and Overseas Industrial
+                                    Support)</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MINIMAL ARCHITECTURAL FOOTER -->
+    <!-- UNIFIED ARCHITECTURAL FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-name">NANDIGHOSH AUTOMATION</span>
+                    <span class="footer-tagline">Industrial Automation &amp; Electrical Engineering</span>
+                </div>
+                <nav class="footer-nav" aria-label="Footer Navigation">
+                    <a href="#capabilities">Capabilities</a>
+                    <a href="#industries">Industries we serve</a>
+                    <a href="#contact">Get in touch</a>
+
+                </nav>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <span class="footer-copy">© 2026 Nandighosh Automation. All rights reserved.</span>
+                <span class="footer-credit">
+                    Designed &amp; Hosted by <a href="https://syntropicsolution.com" target="_blank"
+                        rel="noopener">Syntropic Solution</a> · syntropicsolution.com
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js?v=7"></script>
+
+    <script src="js/lucide.min.js"></script>
+      <script src="https://unpkg.com"></script>
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+
+</body>
+
+</html>
