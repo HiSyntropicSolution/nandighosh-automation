@@ -101,7 +101,7 @@ function renderCapabilitySunburst() {
       name: ["Commissioning"],
       color: "#e4f2d8",
       outerColor: "#d5e8c5",
-      items: ["PCS7", "PLC", "DCS", "DC Drives", "VFD / Servo"]
+      items: ["HMI", "PLC", "DCS", "DC Drives", "VFD / Servo"]
     },
     {
       name: ["Automation", "IT"],
